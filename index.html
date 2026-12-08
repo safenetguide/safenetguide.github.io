@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SafeNet Guide - plain advice on public Wi-Fi, privacy and VPNs</title>
+<meta name="description" content="Straight answers about public Wi-Fi safety, checking a network before you join, and what a VPN really does, written for people who just want to know if they are safe.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b6b53'/%3E%3Cpath d='M16 6.5l7.2 2.6v6.1c0 4.4-3 8.2-7.2 10.3-4.2-2.1-7.2-5.9-7.2-10.3V9.1L16 6.5z' fill='none' stroke='white' stroke-width='1.9' stroke-linejoin='round'/%3E%3Cpath d='M12.4 16.2l2.6 2.6 4.8-5' fill='none' stroke='white' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#12181f;--muted:#5b6673;--line:#e3e7ec;--accent:#0b6b53}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+header{border-bottom:1px solid var(--line);padding:20px}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:19px;text-decoration:none;color:var(--ink);letter-spacing:-.01em}
+.brand span{color:var(--accent)}
+nav.toc{margin:34px auto 10px}
+nav.toc ol{padding-left:20px}
+nav.toc a{color:var(--accent);text-decoration:none}
+nav.toc a:hover{text-decoration:underline}
+article{padding:34px 0;border-top:1px solid var(--line)}
+h1{font-size:30px;line-height:1.2;letter-spacing:-.02em;margin:0 0 14px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:0 0 14px}
+h3{font-size:18px;margin:26px 0 8px}
+p{margin:0 0 16px}
+.lede{color:var(--muted);font-size:18px}
+footer{border-top:1px solid var(--line);padding:28px 0 60px;color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/"><svg class="mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0b6b53"/><path d="M16 6.5l7.2 2.6v6.1c0 4.4-3 8.2-7.2 10.3-4.2-2.1-7.2-5.9-7.2-10.3V9.1L16 6.5z" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round"/><path d="M12.4 16.2l2.6 2.6 4.8-5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>SafeNet <span>Guide</span></a></div></header>
+<main class="wrap">
+  <h1>Plain advice on public Wi-Fi, privacy and VPNs</h1>
+  <p class="lede">No scare stories and no jargon. Three short guides on what actually puts you at risk on a network you do not own, and what is worth doing about it.</p>
+  <nav class="toc">
+    <ol>
+      <li><a href="#wifi-danger">Is Public Wi-Fi Actually Dangerous? What&#x27;s Real and What Isn&#x27;t</a></li>
+      <li><a href="#check-network">How to Check If a Wi-Fi Network Is Safe Before You Connect</a></li>
+      <li><a href="#vpn-what-it-does">What a VPN Actually Does, and What It Doesn&#x27;t</a></li>
+    </ol>
+  </nav>
+  <article id="wifi-danger">
+    <h2>Is Public Wi-Fi Actually Dangerous? What&#x27;s Real and What Isn&#x27;t</h2>
+    <p class="lede">Public Wi-Fi gets blamed for everything from stolen bank accounts to hacked cameras. Most of that fear is out of date. Here is what a coffee-shop network can really see, what other people on it can do, and the two things that actually protect you.</p>
+    <p>Most public Wi-Fi advice is either out of date or exaggerated. Here is what actually happens when you join a coffee shop network, and what is worth doing about it.</p>
+<h3>What the network can see</h3>
+<p>Whoever runs the router can see which sites you visit and when. That is not a hack, it is how routing works. In most setups it means a list of domain names, not your passwords.</p>
+<h3>What other people on the network can do</h3>
+<p>On an open network, the traffic between your device and the router can be readable. Someone on the same network can run a free tool and watch what passes by, or answer a request for a site you typed and serve a lookalike login page instead. It is rare in a normal cafe, but it is cheap to do.</p>
+<h3>Why most of it is already handled</h3>
+<p>Nearly every site you actually use, and every major app, encrypts traffic with HTTPS or TLS. On those connections, someone watching the network sees that you visited a site, not what you did there. The padlock in the address bar is the signal: if it is there, the content is encrypted in transit.</p>
+<h3>Where the real risk sits</h3>
+<p>The risk concentrates in a few places: login pages that are not encrypted, older apps that still send data in plain text, captive portals that ask for personal details, and networks set up by someone pretending to be the venue. A network named after the cafe but run by a stranger is the classic version, and it costs almost nothing to set up.</p>
+<h3>What actually helps</h3>
+<p>Ask staff for the exact network name before you connect. Do not enter a password or a card number on a network you do not control, unless the page is encrypted and you expected to be there. Keep the device and the apps updated, because updates close the holes these attacks rely on. If you handle sensitive work while travelling, a VPN covers the gap that HTTPS leaves: it hides which sites you visit from the network, not just what you send to them.</p>
+<p>Public Wi-Fi is not a trap. It is a network you do not control, and the useful question is not whether it is safe but what you are about to type on it.</p>
+  </article>
+  <article id="check-network">
+    <h2>How to Check If a Wi-Fi Network Is Safe Before You Connect</h2>
+    <p class="lede">Two minutes of checking before you join saves a lot of trouble later. This is the short list worth running on any network you do not own, from hotel Wi-Fi to an airport lounge.</p>
+    <p>Three questions settle most of it, and they take less than a minute. You do not need any app for the first two.</p>
+<h3>1. Is the network name exactly what the venue told you?</h3>
+<p>Ask at the counter what the network is called. Then look at the list on your phone and match it letter for letter. A network with a similar name, an extra word, or a number added to the end is the oldest trick there is: someone nearby sets up a network that looks like the venue, you join it, and everything you send passes through their machine.</p>
+<h3>2. Does the page you land on use HTTPS?</h3>
+<p>When the sign-in page opens, check the address bar. If it starts with https and shows a padlock, the connection is encrypted. If it starts with http and there is no padlock, anything you type on that page, including a password, is readable by anyone on the network. Do not sign in to anything on that page. Close it and use your phone's mobile data instead.</p>
+<h3>3. Does the network ask for more than it should?</h3>
+<p>A cafe portal might ask for an email address or a room number. It should not ask for a card number, a social security number, or the password to your email account. Requests like that are a reason to disconnect, not to fill the form.</p>
+<h3>When it is fine to keep using it</h3>
+<p>For reading, maps, and anything behind a padlock, a normal public network is a reasonable trade. The line worth holding is this: no passwords, no banking, and no work logins on a network you do not control, unless you have a VPN running or you are on your own mobile data.</p>
+<h3>The one habit that covers the rest</h3>
+<p>Turn on your phone's hotspot for the things that matter and leave the cafe network for everything else. It costs a little data and removes the whole category of problem. If you travel and work from public networks regularly, a VPN does the same job without the data cost.</p>
+<p>None of this requires expertise. It requires asking one question at the counter and glancing at the address bar before you type.</p>
+  </article>
+  <article id="vpn-what-it-does">
+    <h2>What a VPN Actually Does, and What It Doesn&#x27;t</h2>
+    <p class="lede">A VPN is sold as anonymity. It is not that. It is a tunnel between your device and one company&#x27;s server. That is useful, and it is limited. Here is the honest version.</p>
+    <p>A VPN does one job well, and it is not the job most of the advertising promises. Knowing the difference saves you money and stops you relying on it for something it cannot do.</p>
+<h3>What it does</h3>
+<p>It encrypts the connection between your device and the VPN server, and it sends your traffic through that server instead of directly to the site. The effect on a public network is real: the cafe router can see that you are connected to a VPN, but not which sites you visit or what you send to them. Your internet provider at home sees the same thing.</p>
+<h3>What it does not do</h3>
+<p>It does not make your connection faster. It adds a step, and it is usually slightly slower, sometimes noticeably so on a long distance server. It does not make you anonymous: the site you log into still knows who you are, your browser still has a fingerprint, and the VPN company can see your traffic unless it has been audited. It does not stop malware, phishing pages, or a lookalike login screen. It does not protect a device that is already compromised.</p>
+<h3>Who actually gets value from it</h3>
+<p>People who work from networks they do not control: hotels, airports, cafes, coworking spaces, shared housing. People who want their home internet provider to stop profiling what they visit. People who need to appear in another country for a service that is not available where they are. If none of that is you, and you mostly browse at home, the honest answer is that you probably do not need to pay for one.</p>
+<h3>What to check before paying</h3>
+<p>Ignore the "military grade encryption" line, every provider has the same encryption. Look at three things instead: whether the provider has published an independent no-logs audit, how many devices one subscription covers, and how the speed holds up on a server near you. A free tier is a fair way to test the speed before committing; Proton VPN, for example, keeps a limited free plan, and NordVPN sells monthly plans if you would rather not take an annual one.</p>
+<h3>Where it fits in a normal routine</h3>
+<p>Use the padlock rule first: any page without HTTPS is not a page to type a password into, VPN or not. Then use the VPN for the sessions that matter on networks you do not trust. That is the whole strategy. It is a seatbelt, not a force field.</p>
+<p>A VPN is worth having if you are on other people's networks often. It is not worth having because an ad told you the internet is out to get you.</p>
+  </article>
+</main>
+<footer><div class="wrap">
+  <p>SafeNet Guide is written and maintained by one person. Some pages may contain affiliate links: if you buy through one, this site may earn a commission at no extra cost to you. Recommendations are not paid for.</p>
+  <p><a href="/privacy.html">Privacy and disclosure</a></p>
+</div></footer>
+</body>
+</html>
