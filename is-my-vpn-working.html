@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="mitgo-verification" content="bca1bade-90fb-4d1c-8e9e-c6f519cb6e3e" />
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Is Your VPN Actually Working? Five Checks in Two Minutes</title>
+<meta name="description" content="A VPN can say Connected and still leak your real address. Five quick checks, in order, that show whether it is doing the job you paid for.">
+<link rel="canonical" href="https://safenetguide.github.io/is-my-vpn-working.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b6b53'/%3E%3Cpath d='M16 6.5l7.2 2.6v6.1c0 4.4-3 8.2-7.2 10.3-4.2-2.1-7.2-5.9-7.2-10.3V9.1L16 6.5z' fill='none' stroke='white' stroke-width='1.9' stroke-linejoin='round'/%3E%3Cpath d='M12.4 16.2l2.6 2.6 4.8-5' fill='none' stroke='white' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#12181f;--muted:#5b6673;--line:#e3e7ec;--accent:#0b6b53}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+header{border-bottom:1px solid var(--line);padding:20px}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:19px;text-decoration:none;color:var(--ink);letter-spacing:-.01em}
+.brand span{color:var(--accent)}
+main{padding:34px 0 10px}
+h1{font-size:30px;line-height:1.2;letter-spacing:-.02em;margin:0 0 14px}
+h2{font-size:22px;line-height:1.3;letter-spacing:-.01em;margin:32px 0 10px}
+p{margin:0 0 16px}
+.lede{color:var(--muted);font-size:18px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 26px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin:0 0 8px}
+.note{border-left:3px solid var(--accent);padding:2px 0 2px 16px;color:var(--ink);margin:24px 0}
+footer{border-top:1px solid var(--line);padding:28px 0 60px;color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+a{color:var(--accent)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Is Your VPN Actually Working? Five Checks in Two Minutes","datePublished":"2026-12-08","dateModified":"2026-12-08","author":{"@type":"Person","name":"SafeNet Guide"},"publisher":{"@type":"Organization","name":"SafeNet Guide"},"mainEntityOfPage":"https://safenetguide.github.io/is-my-vpn-working.html"}
+</script>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/"><svg class="mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0b6b53"/><path d="M16 6.5l7.2 2.6v6.1c0 4.4-3 8.2-7.2 10.3-4.2-2.1-7.2-5.9-7.2-10.3V9.1L16 6.5z" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round"/><path d="M12.4 16.2l2.6 2.6 4.8-5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>SafeNet <span>Guide</span></a></div></header>
+<main class="wrap">
+<h1>Is Your VPN Actually Working? Five Checks in Two Minutes</h1>
+<p class="lede">The app says Connected. That only means the tunnel was built, not that your traffic is going through it. These five checks, in this order, show whether the VPN is doing the job you paid for.</p>
+<p class="meta">Published 8 December 2026</p>
+
+<p>Almost every VPN complaint comes from the same place: the connection dropped quietly, or it never covered the traffic you assumed it covered. Both are easy to spot once you know what to look at.</p>
+
+<h2>1. Does the site see a different address?</h2>
+<p>With the VPN on, open an IP lookup page in a normal browser window. It should show the address of the VPN server and the city that server is in, not your home town. Then turn the VPN off, reload, and check that the address changes back. If the number stays the same in both states, traffic is not going through the tunnel, whatever the app says.</p>
+<p>Do this once per device. Phones and laptops can be on different settings without telling you.</p>
+
+<h2>2. Are your DNS requests going through the tunnel too?</h2>
+<p>DNS is the lookup that turns a name like your bank into a numeric address. A VPN that carries your pages but leaves the lookups with your internet provider is leaking a list of everything you visit. A DNS leak test page shows which resolver answers your requests: it should be the VPN provider's own, or a public one, not your broadband provider's.</p>
+<p>This is the leak that matters most in practice, and the one most people never check.</p>
+
+<h2>3. What happens when the tunnel drops?</h2>
+<p>Every VPN has a kill switch, and the good ones are on by default. Test it once: connect, then switch off Wi-Fi and mobile data for a moment, or force the app to reconnect, and watch whether the internet stops working until the tunnel comes back. If pages load normally while the VPN is reconnecting, your real address is exposed during that gap.</p>
+<p>If the app has a kill switch setting, turn it on and repeat the test. On some plans it is an extra, not a default.</p>
+
+<h2>4. Is the browser leaking around the tunnel?</h2>
+<p>WebRTC is the browser feature behind video calls. It can reveal your real address to a website even while the VPN is on, because it asks the operating system directly instead of using the tunnel. A WebRTC leak test page will show it in one line: if you see your home address next to the VPN address, that browser is leaking.</p>
+<p>The fix is a setting in the browser or a VPN app that blocks WebRTC while connected. Both Firefox and Chrome-based browsers can be made to stop it.</p>
+
+<h2>5. How much speed did you actually lose?</h2>
+<p>Run a speed test with the VPN off, then with it on, on the same server you would normally pick. A drop of 10 to 20 percent is normal. A drop of more than half means either a distant server or an overloaded one, and switching to a nearer city usually fixes it.</p>
+<p>Speed is not a security setting, but it is the reason most people stop using a VPN after two weeks. A server that is fast enough to leave on is worth more than one that is theoretically better and unusable.</p>
+
+<div class="note">A VPN can pass all five checks and still not make you anonymous. It hides your address from the site you visit and hides the site from your network. It does not hide you from the site once you log in.</div>
+
+<h2>If a check fails</h2>
+<p>Work through them in order, because a failure in check one or two makes the rest meaningless. Update the app first, then reconnect, then try a different server. If DNS still leaks, switch the app's DNS setting to its own resolver, or set the operating system's DNS to a public one. If the kill switch does not hold, stop trusting that app on public networks until it is fixed.</p>
+
+<h2>The two-minute version</h2>
+<p>Address changed, DNS through the tunnel, kill switch holds, no WebRTC leak, speed acceptable. Run it once when you install, once after any update, and any time a page behaves oddly. That is enough to stop the most common kind of quiet failure, which is the VPN being on in the corner of the screen while your traffic goes around it.</p>
+
+<p><a href="/">Back to all guides</a></p>
+</main>
+<footer><div class="wrap">
+  <p>SafeNet Guide is written and maintained by one person. Some pages may contain affiliate links: if you buy through one, this site may earn a commission at no extra cost to you. Recommendations are not paid for.</p>
+  <p><a href="/privacy.html">Privacy and disclosure</a></p>
+</div></footer>
+</body>
+</html>
