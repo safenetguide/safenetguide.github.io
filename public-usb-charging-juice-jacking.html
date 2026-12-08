@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="mitgo-verification" content="bca1bade-90fb-4d1c-8e9e-c6f519cb6e3e" />
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Public USB Charging Ports: How Real Is Juice Jacking?</title>
+<meta name="description" content="Juice jacking is the fear that an airport USB port will copy your phone. The risk is real but small, and there is a cheap way to remove it entirely. Here is the honest picture.">
+<link rel="canonical" href="https://safenetguide.github.io/public-usb-charging-juice-jacking.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b6b53'/%3E%3Cpath d='M16 6.5l7.2 2.6v6.1c0 4.4-3 8.2-7.2 10.3-4.2-2.1-7.2-5.9-7.2-10.3V9.1L16 6.5z' fill='none' stroke='white' stroke-width='1.9' stroke-linejoin='round'/%3E%3Cpath d='M12.4 16.2l2.6 2.6 4.8-5' fill='none' stroke='white' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#12181f;--muted:#5b6673;--line:#e3e7ec;--accent:#0b6b53}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+header{border-bottom:1px solid var(--line);padding:20px}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:19px;text-decoration:none;color:var(--ink);letter-spacing:-.01em}
+.brand span{color:var(--accent)}
+main{padding:34px 0 10px}
+h1{font-size:30px;line-height:1.2;letter-spacing:-.02em;margin:0 0 14px}
+h2{font-size:22px;line-height:1.3;letter-spacing:-.01em;margin:32px 0 10px}
+p{margin:0 0 16px}
+.lede{color:var(--muted);font-size:18px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 26px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin:0 0 8px}
+.note{border-left:3px solid var(--accent);padding:2px 0 2px 16px;color:var(--ink);margin:24px 0}
+footer{border-top:1px solid var(--line);padding:28px 0 60px;color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+a{color:var(--accent)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Public USB Charging Ports: How Real Is Juice Jacking?","datePublished":"2026-12-08","dateModified":"2026-12-08","author":{"@type":"Person","name":"SafeNet Guide"},"publisher":{"@type":"Organization","name":"SafeNet Guide"},"mainEntityOfPage":"https://safenetguide.github.io/public-usb-charging-juice-jacking.html"}
+</script>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/"><svg class="mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0b6b53"/><path d="M16 6.5l7.2 2.6v6.1c0 4.4-3 8.2-7.2 10.3-4.2-2.1-7.2-5.9-7.2-10.3V9.1L16 6.5z" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round"/><path d="M12.4 16.2l2.6 2.6 4.8-5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>SafeNet <span>Guide</span></a></div></header>
+<main class="wrap">
+<h1>Public USB Charging Ports: How Real Is Juice Jacking?</h1>
+<p class="lede">You have probably seen the warning: do not plug your phone into an airport USB port, it could be copying your data. The attack is real. How often it happens is a different question, and the answer changes what is worth doing about it.</p>
+<p class="meta">Published 8 December 2026</p>
+
+<p>Juice jacking is the name for a USB port that charges your phone and also talks to it. A USB cable carries power and data on the same wires, so a modified port, or a small device hidden behind a normal-looking outlet, can charge the battery while asking the phone for its files.</p>
+
+<h2>How the attack works in practice</h2>
+<p>When you plug an iPhone into a computer for the first time, it asks whether you trust that computer. Android asks something similar, or defaults to charging only depending on the version and the settings. That prompt is the whole defence. If you tap Trust on the wrong port, the port can read photos, contacts and messages, and in the worst case install a profile that keeps access after you unplug.</p>
+<p>A port with a hidden computer behind it can also try to imitate a keyboard and type commands, which is faster than browsing files. Both versions need one thing from you: the phone has to accept the connection.</p>
+
+<h2>How often does it actually happen</h2>
+<p>There is no public record of a confirmed wave of juice jacking attacks at airports or hotels. The warnings that made it famous were based on the plausibility of the attack and a few demonstrations, not on a body of reported victims. Security researchers have shown working setups at conferences for years, and the cost of the hardware is low.</p>
+<p>So the honest position is this: the risk is small, the attack is cheap, and the fix is cheaper. That combination is why the advice persists even without a crime wave behind it.</p>
+
+<div class="note">You do not need to be afraid of airport outlets. You need to stop plugging into the data half of them, which takes one inexpensive accessory or one different habit.</div>
+
+<h2>What actually removes the risk</h2>
+<ol>
+<li><strong>Use the wall outlet, not the USB port.</strong> Bring your own charger and plug it into a normal power socket. A socket carries electricity and nothing else, so there is nothing to talk to.</li>
+<li><strong>Carry a power bank.</strong> It charges from the bank, not from the airport, and it works on a train or a plane where there is no outlet at all.</li>
+<li><strong>Use a charge-only cable.</strong> These have the data wires removed, so the phone can draw power and cannot exchange information. They cost a few dollars and live in your bag with the charger.</li>
+<li><strong>Use a USB data blocker.</strong> A small adapter that sits between the cable and the port and passes power only. It is the same idea in a different shape and it works with cables you already own.</li>
+</ol>
+<p>Any one of these is enough. You do not need all four.</p>
+
+<h2>If you already plugged in</h2>
+<p>Watch what the phone asked you. If it showed a trust prompt and you declined, nothing was shared. If you accepted, unplug, then check for anything installed: on iPhone, look in Settings, General, VPN and Device Management for a profile you do not recognise. On Android, check for device admin apps and unknown apps with accessibility access. Change the passcode if you are unsure, and sign out of accounts from another device if you want to be thorough.</p>
+<p>Declining the prompt and unplugging is enough in the overwhelming majority of cases.</p>
+
+<h2>What about wireless charging and public cables</h2>
+<p>Wireless charging pads carry no data, so the juice jacking concern does not apply, though a poorly made pad can heat a phone. A cable left plugged into a public port is worse than the port itself, because you cannot see what it is connected to. Treat any cable that is not yours as something to leave alone.</p>
+
+<h2>The short version</h2>
+<p>Bring your own charger and use the socket. If there is no socket, use a power bank or a charge-only cable. Never tap Trust on a port you do not own. That is the entire defence, it costs less than a coffee at the airport, and it removes a category of worry that the headlines keep alive.</p>
+
+<p><a href="/">Back to all guides</a></p>
+</main>
+<footer><div class="wrap">
+  <p>SafeNet Guide is written and maintained by one person. Some pages may contain affiliate links: if you buy through one, this site may earn a commission at no extra cost to you. Recommendations are not paid for.</p>
+  <p><a href="/privacy.html">Privacy and disclosure</a></p>
+</div></footer>
+</body>
+</html>
