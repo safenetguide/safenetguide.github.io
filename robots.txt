@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://safenetguide.github.io/sitemap.xml
+Sitemap: https://thesafenetguide.com/sitemap.xml
