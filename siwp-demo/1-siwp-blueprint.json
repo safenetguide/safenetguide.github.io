@@ -1,0 +1,20 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "landingPage": "/?siwp_invoice=demoinvoice123456",
+  "login": true,
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginZipFile": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/safenetguide/safenetguide.github.io/main/siwp-demo/simple-invoices-wp-1.0.0.zip"
+      },
+      "options": { "activate": true }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; update_option('siwp_business_name','Desk Studio'); update_option('siwp_business_email','billing@deskstudio.test'); update_option('siwp_business_address',\"Desk Studio\\n12 Market Street\\nAustin, TX 78701\"); update_option('siwp_currency','USD'); update_option('siwp_default_tax','0'); update_option('siwp_prefix','INV'); update_option('siwp_payment_notes','Pay by bank transfer to Desk Studio, account 0000 1111 2222. Reference the invoice number.'); update_option('siwp_footer_note','Thank you for your business.'); $id = wp_insert_post(array('post_type'=>'siwp_invoice','post_status'=>'publish','post_title'=>'Website refresh - Acme Studio')); update_post_meta($id,'_siwp_client_name','Acme Studio'); update_post_meta($id,'_siwp_client_email','billing@acme.test'); update_post_meta($id,'_siwp_client_address',\"Acme Studio\\n88 Congress Ave\\nAustin, TX 78701\"); update_post_meta($id,'_siwp_issue_date','2026-12-13'); update_post_meta($id,'_siwp_due_date','2026-12-27'); update_post_meta($id,'_siwp_notes','Website refresh as agreed, including the new landing page.'); update_post_meta($id,'_siwp_items',array(array('desc'=>'Logo design','qty'=>1,'price'=>1200),array('desc'=>'Landing page build','qty'=>1,'price'=>750),array('desc'=>'Hosting setup','qty'=>1,'price'=>150))); update_post_meta($id,'_siwp_tax_rate',0); update_post_meta($id,'_siwp_discount',0); update_post_meta($id,'_siwp_status','sent'); update_post_meta($id,'_siwp_token','demoinvoice123456'); update_post_meta($id,'_siwp_number','INV-2026-0001');"
+    }
+  ]
+}
