@@ -1,0 +1,26 @@
+{
+ "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+ "preferredVersions": {
+  "php": "8.3",
+  "wp": "latest"
+ },
+ "landingPage": "/wp-admin/edit.php?post_type=sqwp_quote",
+ "login": true,
+ "steps": [
+  {
+   "step": "installPlugin",
+   "pluginData": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/safenetguide/safenetguide.github.io/main/sqwp-demo/1-sqwp-demo.zip"
+   },
+   "options": {
+    "activate": true,
+    "targetFolderName": "simple-quotes-wp"
+   }
+  },
+  {
+   "step": "runPHP",
+   "code": "<?php\nrequire_once '/wordpress/wp-admin/includes/plugin.php';\n$active = is_plugin_active('simple-quotes-wp/simple-quotes-wp.php');\n$out = array('active' => $active);\n// pure function checks\n$t = sqwp_calculate_totals(array(array('desc'=>'Design','qty'=>2,'price'=>450),array('desc'=>'Hosting','qty'=>1,'price'=>120)), 14, 50);\n$out['totals'] = $t;\n$out['totals_ok'] = (abs($t['subtotal'] - 1020.00) < 0.001 && abs($t['discount'] - 50.00) < 0.001 && abs($t['tax'] - 135.80) < 0.001 && abs($t['total'] - 1105.80) < 0.001);\n$out['expiry_sent_old'] = sqwp_effective_status('sent', '2020-01-01', '2026-12-13');\n$out['expiry_sent_future'] = sqwp_effective_status('sent', '2027-01-01', '2026-12-13');\n$out['expiry_accepted'] = sqwp_effective_status('accepted', '2020-01-01', '2026-12-13');\n// create a quote\nupdate_option('sqwp_business_name', 'Acme Studio');\nupdate_option('sqwp_currency', 'USD');\nupdate_option('sqwp_terms', 'Payment due within 14 days of acceptance.');\n$id = wp_insert_post(array('post_type'=>'sqwp_quote','post_status'=>'publish','post_title'=>''));\n$out['quote_id'] = $id;\nupdate_post_meta($id, '_sqwp_client', array('name'=>'Layla Hassan','company'=>'Nile Interiors','email'=>'layla@example.com'));\nupdate_post_meta($id, '_sqwp_items', array(array('desc'=>'Website redesign','qty'=>1,'price'=>1800),array('desc'=>'Copywriting','qty'=>3,'price'=>120)));\nupdate_post_meta($id, '_sqwp_tax', 14);\nupdate_post_meta($id, '_sqwp_discount', 0);\nupdate_post_meta($id, '_sqwp_status', 'sent');\nupdate_post_meta($id, '_sqwp_valid_until', '2027-01-10');\nupdate_post_meta($id, '_sqwp_notes', 'Timeline: four weeks from acceptance.');\n$num = sqwp_ensure_number((int)$id);\n$token = sqwp_quote_token((int)$id, true);\n$out['number'] = $num;\n$out['token_len'] = strlen($token);\n$out['found_by_token'] = sqwp_find_by_token($token);\n$out['total'] = sqwp_quote_total((int)$id);\n$html = sqwp_render_quote((int)$id);\n$out['render_len'] = strlen($html);\n$out['render_has_total'] = (strpos($html, '$2,462.40') !== false);\n$out['render_has_client'] = (strpos($html, 'Nile Interiors') !== false);\n$out['url'] = sqwp_quote_url((int)$id);\nfile_put_contents('/wordpress/sqwp-test.json', json_encode($out, JSON_PRETTY_PRINT));\necho \"SELFTEST-WRITTEN\";\n"
+  }
+ ]
+}
