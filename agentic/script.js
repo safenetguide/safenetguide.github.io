@@ -312,7 +312,7 @@ export class App {
   /**
    * The address the prepared brief email goes to.
    */
-  static DRAFT_TO = "hello@thesafenetguide.com";
+  static DRAFT_TO = "safenetguide@tutamail.com";
 
   /**
    * Build the email draft for one checked brief: the subject, the body the visitor
