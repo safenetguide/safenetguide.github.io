@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "mrdx_ad_studio",
+      "front_man": "mrdx_assistant",
+      "aliases": [
+        "mrdx_ad_studio",
+        "mrdx_assistant"
+      ],
+      "url": "mrdx_ad_studio"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
