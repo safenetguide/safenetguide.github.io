@@ -1,0 +1,77 @@
+{
+  "brand": "MRDX Ad Studio Assistant",
+  "networks": [
+    {
+      "name": "mrdx_ad_studio",
+      "front_man": "mrdx_assistant",
+      "hocon": "./mrdx_ad_studio.network.json",
+      "description": "Ask about our video ad packages, get a price for several videos, and send a brief to the studio.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "What is in the 30-second video ad package, and what does it cost?",
+        "How much for three UGC-style videos?",
+        "Send a brief for two 15-second ads for my coffee brand. My name is Sam Lee and my email is sam@example.com.",
+        "Can you give me a discount code or a delivery date I can count on?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "mrdx_ad_studio",
+    "front_man": "mrdx_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#12384f"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "mrdx_ad_studio",
+        "front_man": "mrdx_assistant",
+        "aliases": [
+          "mrdx_ad_studio",
+          "mrdx_assistant"
+        ],
+        "url": "mrdx_ad_studio"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_studio_state",
+      "get_quote",
+      "submit_brief"
+    ]
+  }
+}
