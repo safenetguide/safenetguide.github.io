@@ -5,14 +5,14 @@
       "name": "mrdx_ad_studio",
       "front_man": "mrdx_assistant",
       "hocon": "./mrdx_ad_studio.network.json",
-      "description": "Ask about our video ad packages, get a price for several videos, and send a brief to the studio.",
+      "description": "Ask about our video ad packages, get a price for several videos, and prepare a brief email to the studio.",
       "tags": [
         "agentified-website"
       ],
       "sample_queries": [
         "What is in the 30-second video ad package, and what does it cost?",
         "How much for three UGC-style videos?",
-        "Send a brief for two 15-second ads for my coffee brand. My name is Sam Lee and my email is sam@example.com.",
+        "Prepare a brief for two 15-second ads for my coffee brand. My name is Sam Lee and my email is sam@example.com.",
         "Can you give me a discount code or a delivery date I can count on?"
       ]
     }

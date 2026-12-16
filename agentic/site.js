@@ -18,7 +18,7 @@ export class AssistantMount {
   /**
    * The first chat message once the visitor has a key: what the assistant can do here.
    */
-  static GREETING = "I can tell you what each package costs, work out a total for several videos, and send your brief to the studio.";
+  static GREETING = "I can tell you what each package costs, work out a total for several videos, and prepare your brief email to the studio.";
 
   /**
    * The confirmation dialog's words for each irreversible action. Name each button after

@@ -3,8 +3,8 @@
 The MRDX Ad Studio site with an assistant built into the page. The site shows four
 video ad packages, works out the price for one or more videos, and takes a short brief.
 The assistant runs in the visitor's browser, uses the visitor's own LLM API key, answers
-from the site's real data and calls the site's own functions to quote a price and send
-the brief. It is plain HTML, CSS and JavaScript modules with no build step and no server.
+from the site's real data and calls the site's own functions to quote a price and
+prepare the brief email. It is plain HTML, CSS and JavaScript modules with no build step and no server.
 
 Made for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) by
 following the `agentify-website` skill in
@@ -28,7 +28,7 @@ rather than opening `index.html` from disk: browsers do not run JavaScript modul
 
 1. Read the four packages: a 15-second ad, a 30-second ad, a UGC-style ad and a logo animation.
 2. Under **Get a price**, choose a package and how many videos, then select **Calculate**.
-3. Under **Send a brief**, fill in your name, email and package, then select **Prepare the
+3. Under **Prepare a brief**, fill in your name, email and package, then select **Prepare the
    brief email**. You get a request code and an email draft. Your email app opens with it,
    or you copy it with the button. The site prepares the draft and sends nothing: you send
    it from your own email app.
@@ -36,8 +36,8 @@ rather than opening `index.html` from disk: browsers do not run JavaScript modul
    [Otari](https://otari.ai) API key or select **Connect with Otari**, then select
    **Save and start**. The site uses hosted Otari (`https://api.otari.ai/api/v1`) with
    `alibaba/qwen3.8-flash` by default. Then ask, for example, "How much for three UGC-style
-   videos?" or "Send a brief for two 15-second ads for my coffee brand. My name is Sam Lee
-   and my email is sam@example.com." The browser asks you to confirm before a brief is sent.
+   videos?" or "Prepare a brief for two 15-second ads for my coffee brand. My name is Sam Lee
+   and my email is sam@example.com." The browser asks you to confirm before the draft is prepared.
 5. When you are done, select **Delete setup** under **Advanced settings (optional)** and
    close the tab: the tab keeps using the key until it is closed.
 
@@ -81,14 +81,14 @@ One agent, `mrdx_assistant`, with three website tools:
 | --- | --- | --- |
 | `website_get_studio_state` | read | The packages with their ids, lengths and prices, the last quote and brief, the page's own sentences, the page version |
 | `website_get_quote` | read | The unit price, quantity and total for one package, through the page's own calculator |
-| `website_submit_brief` | irreversible | Sends the brief and returns a request code; the browser asks the visitor to confirm first |
+| `website_submit_brief` | irreversible | Prepares a brief email draft on the page and returns a request code. Nothing is sent by the site; the visitor reviews and sends the draft from their own email app. |
 
 The network URL is this folder plus the network name: `mrdx_ad_studio` (for example
 `https://thesafenetguide.com/agentic/mrdx_ad_studio`). Another agent site that calls it
 gets one read, shared through `bridge/bridge-actions.js` with every site: the public
 packages and prices, which this site's page shows anyway. It never gets a visitor's quote
 or brief, and it gets no write; its assistant points the visitor to this site's page to
-send a brief.
+prepare a brief.
 
 ## What the assistant can and cannot do
 

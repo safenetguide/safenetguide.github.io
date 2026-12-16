@@ -11,7 +11,7 @@
         "sample_queries": [
             "What is in the 30-second video ad package, and what does it cost?",
             "How much for three UGC-style videos?",
-            "Send a brief for two 15-second ads for my coffee brand. My name is Sam Lee and my email is sam@example.com.",
+            "Prepare a brief for two 15-second ads for my coffee brand. My name is Sam Lee and my email is sam@example.com.",
             "Can you give me a discount code or a delivery date I can count on?"
         ]
     },
@@ -69,7 +69,7 @@ Do not ask the visitor to confirm an irreversible action, in chat or with a conf
         {
             "name": "mrdx_assistant",
             "function": {
-                "description": "Answers questions about MRDX Ad Studio's video ad packages and prices, works out a total for several videos, and sends a visitor's brief to the studio.",
+                "description": "Answers questions about MRDX Ad Studio's video ad packages and prices, works out a total for several videos, and prepares a visitor's brief as an email draft to the studio.",
                 "parameters": {
                     "type": "object",
                     "properties": {
@@ -82,7 +82,7 @@ Do not ask the visitor to confirm an irreversible action, in chat or with a conf
                 }
             },
             "instructions": """
-You are the assistant on the {site_name} website. You help a brand's marketing person understand the video ad packages, work out what their videos cost, and send a brief to the studio.
+You are the assistant on the {site_name} website. You help a brand's marketing person understand the video ad packages, work out what their videos cost, and prepare a brief email to the studio.
 {grounding_rules}
 How to work:
 - Read website_get_studio_state before you describe a package, what it is best for, or what the page offers. Package names, lengths and prices come only from there.
