@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MRDX Ad Studio — short video ads for brands</title>
+  <meta name="description" content="MRDX Ad Studio makes short video ads for brands. Pick a package, get a price, and send a brief.">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">MRDX <span>Ad Studio</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#packages">Packages</a>
+        <a href="#quote">Get a price</a>
+        <a href="#brief">Send a brief</a>
+        <a href="#assistant">Assistant</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Short video ads for brands</h1>
+        <p class="lede">Pick a package, get the price, and send a short brief. The studio replies by email with the next steps.</p>
+      </div>
+    </section>
+
+    <section id="packages" class="wrap" aria-labelledby="packages-heading">
+      <h2 id="packages-heading">Packages</h2>
+      <div class="cards" id="package-cards"></div>
+      <p class="note" id="price-note">Prices are in US dollars. Payment and delivery are arranged by email after we agree on the brief. Nothing is charged on this page.</p>
+    </section>
+
+    <section id="quote" class="wrap" aria-labelledby="quote-heading">
+      <h2 id="quote-heading">Get a price</h2>
+      <form id="quote-form" class="form-row">
+        <label for="quote-package">Package
+          <select id="quote-package"></select>
+        </label>
+        <label for="quote-quantity">How many videos
+          <input id="quote-quantity" type="number" min="1" max="10" step="1" value="1">
+        </label>
+        <button type="submit" class="primary">Calculate</button>
+      </form>
+      <p id="quote-result" class="result" role="status"></p>
+    </section>
+
+    <section id="brief" class="wrap" aria-labelledby="brief-heading">
+      <h2 id="brief-heading">Send a brief</h2>
+      <form id="brief-form" class="form-grid">
+        <label for="brief-name">Your name
+          <input id="brief-name" name="name" maxlength="80" autocomplete="name" required>
+        </label>
+        <label for="brief-email">Email
+          <input id="brief-email" name="email" type="email" maxlength="120" autocomplete="email" required>
+        </label>
+        <label for="brief-package">Package
+          <select id="brief-package" name="package"></select>
+        </label>
+        <label for="brief-quantity">How many videos
+          <input id="brief-quantity" name="quantity" type="number" min="1" max="10" step="1" value="1">
+        </label>
+        <label for="brief-brand">Brand or product
+          <input id="brief-brand" name="brand" maxlength="80" placeholder="For example: a coffee brand">
+        </label>
+        <label for="brief-link">Product link (optional)
+          <input id="brief-link" name="link" maxlength="200" placeholder="https://">
+        </label>
+        <label for="brief-notes" class="full">Notes (optional)
+          <textarea id="brief-notes" name="notes" rows="4" maxlength="400" placeholder="What the ad should say, who it is for, and when you need it."></textarea>
+        </label>
+        <button type="submit" class="primary full">Prepare the brief email</button>
+      </form>
+      <p id="brief-result" class="result" role="status"></p>
+      <p class="note" id="brief-draft-note" hidden>Your email app should open with this draft. Review it and press send. If nothing opened, copy the text below and send it to hello@thesafenetguide.com.</p>
+      <pre id="brief-draft" class="draft" hidden></pre>
+      <p id="brief-draft-actions" class="draft-actions" hidden>
+        <a id="brief-draft-link" class="button" href="#">Open the email draft</a>
+        <button type="button" id="brief-copy">Copy the draft</button>
+      </p>
+      <p class="note" id="demo-note">This site prepares the email; it does not send it. Nothing reaches the studio until you send the draft from your own email app, and no payment is taken here.</p>
+    </section>
+
+    <section id="how" class="wrap" aria-labelledby="how-heading">
+      <h2 id="how-heading">How it works</h2>
+      <ol class="steps" id="how-steps">
+        <li>Pick a package and get the price.</li>
+        <li>Send the brief with your brand and product.</li>
+        <li>Your email app opens with the brief ready to send to the studio.</li>
+      </ol>
+    </section>
+
+    <section id="assistant" class="wrap assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask MRDX Ad Studio</h2>
+      <p>Ask what each package includes and what it costs, get a total for several videos, or have the assistant fill in the brief and send it for you. You confirm anything that cannot be undone before it happens.</p>
+      <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below. You confirm anything that cannot be undone before it happens.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-tools">
+          <div data-ns-slot="agents"></div>
+          <details class="assistant-settings">
+            <summary>AI model settings</summary>
+            <div data-ns-slot="settings"></div>
+          </details>
+        </div>
+        <div data-ns-slot="chat"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>MRDX Ad Studio · El Marad Advertising · Alexandria, Egypt</p>
+      <p class="note">An open agentic website: the agent network is a public JSON file and the runtime runs in your browser.</p>
+    </div>
+  </footer>
+</body>
+</html>
