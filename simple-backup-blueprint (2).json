@@ -1,0 +1,16 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": { "php": "8.2", "wp": "latest" },
+  "login": true,
+  "landingPage": "/wp-admin/tools.php?page=sbwp-backups",
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "url",
+        "url": "https://thesafenetguide.com/simple-backup-wp-1.0.0.zip"
+      },
+      "options": { "activate": true }
+    }
+  ]
+}
