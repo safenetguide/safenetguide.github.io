@@ -1,0 +1,16 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": { "php": "8.2", "wp": "latest" },
+  "login": true,
+  "landingPage": "/wp-admin/edit.php?post_type=siwp_invoice",
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "url",
+        "url": "https://thesafenetguide.com/demo-files/simple-invoices-wp-1.0.6.zip"
+      },
+      "options": { "activate": true }
+    }
+  ]
+}
