@@ -30,6 +30,17 @@ p{margin:0 0 16px}
 footer{border-top:1px solid var(--line);padding:28px 0 60px;color:var(--muted);font-size:14px}
 footer a{color:var(--muted)}
 a{color:var(--accent)}
+
+nav.topics{margin:30px 0 6px}
+nav.topics h2{font-size:20px;margin:0 0 12px}
+nav.topics ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+nav.topics li{margin:0}
+nav.topics a{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+nav.topics a:hover{border-color:var(--accent);background:#f6fbf9}
+nav.topics strong{display:block;font-size:15px;color:var(--accent)}
+nav.topics span{display:block;color:var(--muted);font-size:13px;margin-top:3px}
+p.all{margin:16px 0 0}
+p.all a{font-weight:700}
 </style>
 </head>
 <body>
@@ -37,66 +48,38 @@ a{color:var(--accent)}
 <main class="wrap">
   <h1>Plain advice on public Wi-Fi, privacy and VPNs</h1>
   <p class="lede">No scare stories and no jargon. Short guides on what actually puts you at risk on a network you do not own, and what is worth doing about it.</p>
-  <nav class="toc">
-    <ol>
-      <li><a href="#wifi-danger">Is Public Wi-Fi Actually Dangerous? What&#x27;s Real and What Isn&#x27;t</a></li>
-      <li><a href="#check-network">How to Check If a Wi-Fi Network Is Safe Before You Connect</a></li>
-      <li><a href="#vpn-what-it-does">What a VPN Actually Does, and What It Doesn&#x27;t</a></li>
-    </ol>
+  <nav class="topics" aria-label="Browse guides by topic">
+    <h2>Browse guides by topic</h2>
+    <ul>
+      <li><a href="/guides.html#wifi"><strong>Public Wi-Fi and travel</strong><span>7 guides</span></a></li>
+      <li><a href="/guides.html#vpn"><strong>VPNs</strong><span>11 guides</span></a></li>
+      <li><a href="/guides.html#passwords"><strong>Passwords and sign-in</strong><span>12 guides</span></a></li>
+      <li><a href="/guides.html#phones"><strong>Phones and devices</strong><span>14 guides</span></a></li>
+      <li><a href="/guides.html#privacy"><strong>Privacy and tracking</strong><span>13 guides</span></a></li>
+      <li><a href="/guides.html#scams"><strong>Scams and phishing</strong><span>10 guides</span></a></li>
+      <li><a href="/guides.html#accounts"><strong>Accounts, files and recovery</strong><span>10 guides</span></a></li>
+      <li><a href="/guides.html#identity"><strong>Identity and credit</strong><span>3 guides</span></a></li>
+      <li><a href="/guides.html#malware"><strong>Antivirus and malware</strong><span>5 guides</span></a></li>
+    </ul>
+    <p class="all"><a href="/guides.html">See all 85 guides &rarr;</a></p>
   </nav>
   <section class="latest">
     <h2>Latest guides</h2>
     <ul>
-<li><a href="/securely-erase-usb-external-drive.html">How to Securely Erase a USB Drive or External Hard Drive</a></li>
+      <li><a href="/check-saved-passwords.html">How to Check Your Saved Passwords for Leaks, Reuse, and Weak Passwords</a></li>
+      <li><a href="/ad-blocker-what-it-blocks.html">What Does an Ad Blocker Actually Block?</a></li>
+      <li><a href="/vpn-on-phone-all-the-time.html">Should You Leave a VPN On Your Phone All the Time?</a></li>
+      <li><a href="/securely-erase-usb-external-drive.html">How to Securely Erase a USB Drive or External Hard Drive</a></li>
+      <li><a href="/vpn-on-router-vs-app.html">VPN on a Router vs. an App: Which Fits Your Home?</a></li>
       <li><a href="/vpn-extension-vs-app.html">VPN Extension vs. VPN App: What Does Each One Protect?</a></li>
+      <li><a href="/store-two-factor-backup-codes-safely.html">How to Store Two-Factor Backup Codes Safely</a></li>
+      <li><a href="/remove-location-data-from-photos.html">How to Remove Location Data from Photos Before Sharing</a></li>
+      <li><a href="/move-passwords-to-password-manager-safely.html">How to Move Passwords to a Password Manager Safely</a></li>
       <li><a href="/forgot-password-manager-password.html">Forgot Your Password Manager Password? Check These Steps Before a Reset</a></li>
       <li><a href="/fake-password-manager-apps.html">Fake Password Manager Apps: How to Check Before You Sign In</a></li>
-      <li><a href="/vpn-on-router-vs-app.html">VPN on a Router vs. an App: Which Fits Your Home?</a></li>
-      <li><a href="/store-two-factor-backup-codes-safely.html">How to Store Two-Factor Backup Codes Safely</a></li>
-      <li><a href="/ad-blocker-what-it-blocks.html">What Does an Ad Blocker Actually Block?</a></li>
-      <li><a href="/move-passwords-to-password-manager-safely.html">How to Move Passwords to a Password Manager Safely</a></li>
-      <li><a href="/remove-location-data-from-photos.html">How to Remove Location Data from Photos Before Sharing</a></li>
       <li><a href="/eset-home-security-review-2026.html">ESET Home Security Review 2026: What Each Plan Adds</a></li>
-      <li><a href="/cloud-file-sharing-permissions-check.html">Before You Share a Cloud File: Check the Link and Permissions</a></li>
-      <li><a href="/smart-tv-privacy-settings.html">Smart TV Privacy: Settings to Check Before You Stream</a></li>
-      <li><a href="/unexpected-login-code-what-to-do.html">Got a Login Code You Didn't Request? What to Do Next</a></li>
-      <li><a href="/people-search-site-removal-guide.html">Your Name on a People-Search Site? How to Request Removal</a></li>
-      <li><a href="/check-which-devices-are-signed-in.html">How to Check Which Devices Are Signed In to Your Accounts</a></li>
-      <li><a href="/windows-10-safe-options-2026.html">Still Using Windows 10 in 2026? Your Safe Options</a></li>
-      <li><a href="/how-to-wipe-computer-before-selling.html">How to Wipe a Computer Before You Sell or Donate It</a></li>
-      <li><a href="/vpn-for-small-business.html">VPNs for Small Businesses: What to Set Up Before You Share Files</a></li>
-      <li><a href="/domain-and-hosting-basics.html">Registering a Domain and Hosting a Personal Site: The Order That Avoids Trouble</a></li>
-      <li><a href="/smart-speaker-privacy.html">Smart Speaker Privacy: Settings to Check on Alexa, Google Home, and HomePod</a></li>
-      <li><a href="/gemini-titanium-cybersecurity.html">What Is Gemini Titanium? Google's Cybersecurity AI Explained</a></li>
-      <li><a href="/twitter-became-x-what-changed.html">Twitter Became X: What Changed, and What Did Not?</a></li>
-      <li><a href="/remove-malware-android.html">How to Remove Malware from an Android Phone</a></li>
-      <li><a href="/report-phishing-email-gmail.html">How to Report a Phishing Email in Gmail</a></li>
-      <li><a href="/recover-hacked-account-email-social.html">How to Recover a Hacked Email or Social Account</a></li>
-      <li><a href="/hotel-wifi-safety.html">Hotel Wi-Fi: What Is Actually Safe to Do on It</a></li>
-      <li><a href="/is-my-vpn-working.html">Is Your VPN Actually Working? Five Checks in Two Minutes</a></li>
-      <li><a href="/public-usb-charging-juice-jacking.html">Public USB Charging Ports: How Real Is Juice Jacking?</a></li>
-      <li><a href="/free-vpn-vs-paid.html">Free VPN vs Paid VPN: What You Actually Give Up</a></li>
-      <li><a href="/strong-passwords.html">How to Make a Strong Password You Will Actually Remember</a></li>
-      <li><a href="/two-factor-authentication.html">Two-Factor Authentication: Which Method Is Worth Using</a></li>
-      <li><a href="/vpn-on-phone-all-the-time.html">Should You Leave a VPN On Your Phone All the Time?</a></li>
-      <li><a href="/scams-targeting-parents.html">The Scams That Target Older Parents, and the One Rule That Stops Them</a></li>
-      <li><a href="/is-this-website-safe.html">How to Tell If a Website Is Safe Before You Type a Password</a></li>
-      <li><a href="/data-breach-what-to-do.html">Your Data Was in a Breach: What to Do in the Next Hour</a></li>
-      <li><a href="/phishing-text-messages.html">How to Spot a Phishing Text Message in Ten Seconds</a></li>
-      <li><a href="/lost-stolen-phone.html">Phone Lost or Stolen: The First Ten Minutes</a></li>
-      <li><a href="/travel-phone-safety.html">Traveling Abroad: A Phone and Data Safety Checklist</a></li>
-      <li><a href="/is-my-email-hacked.html">How to Check If Your Email Account Has Been Hacked</a></li>
-      <li><a href="/popup-says-computer-infected.html">A Pop-Up Says Your Computer Is Infected. Here Is What to Do</a></li>
-      <li><a href="/is-incognito-private.html">Is Incognito Mode Private? What It Actually Hides</a></li>
-      <li><a href="/safe-payment-methods-online.html">Shopping Online: Which Payment Method Protects You Most</a></li>
-      <li><a href="/smart-home-camera-settings.html">Smart Home Cameras and Doorbells: The Settings Worth Changing</a></li>
-      <li><a href="/review-app-permissions-iphone-android.html">How to Review App Permissions on iPhone and Android</a></li>
-      <li><a href="/passkeys-account-login-guide.html">Passkeys: How to Sign In Without a Password</a></li>
-      <li><a href="/spot-job-scam-before-accepting.html">How to Spot a Job Scam Before You Accept an Offer</a></li>
-      <li><a href="/google-meet-safety-host-controls.html">Google Meet Safety: Host Controls and What to Do About Abuse</a></li>
-      <li><a href="/ransomware-recovery-backup-guide.html">Ransomware Recovery: What to Do Before and After an Attack</a></li>
-      <li><a href="/erase-phone-before-selling-trade-in.html">How to Erase an iPhone or Android Phone Before Selling It</a></li>
     </ul>
+    <p class="all"><a href="/guides.html">All 85 guides, by topic &rarr;</a></p>
   </section>
   <article id="wifi-danger">
     <h2>Is Public Wi-Fi Actually Dangerous? What&#x27;s Real and What Isn&#x27;t</h2>
