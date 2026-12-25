@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://thesafenetguide.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://thesafenetguide.com/guides.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://thesafenetguide.com/using-someone-elses-wifi.html</loc>
@@ -475,5 +475,55 @@
   <url>
     <loc>https://thesafenetguide.com/plugins/simple-quotes-wp.html</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://thesafenetguide.com/remote-access-scams.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thesafenetguide.com/gift-card-scams.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thesafenetguide.com/romance-scam-warning-signs.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thesafenetguide.com/email-spoofing-how-to-spot.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thesafenetguide.com/fake-delivery-text-scams.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thesafenetguide.com/banking-app-security-settings.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thesafenetguide.com/sms-code-vs-authenticator-app.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thesafenetguide.com/wifi-extender-security.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thesafenetguide.com/smart-doorbell-privacy.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thesafenetguide.com/kids-first-phone-setup.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
